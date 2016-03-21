@@ -4,7 +4,7 @@
 * Lage oppgaver/ Oppgaveside (Youtube video med kontrolspørsmål- pop up)- Henrik
 * Facebook deling av diplom 
 * jQuery (Drag and drop)
-* Nyhetsblog - Aside på oppgavesiden
+* Nyhetsblog - Aside på oppgavesiden - Vegar
 * kontakt oss skjema - Veronika
 * Recommended topics side -
 * Relevant links side -
