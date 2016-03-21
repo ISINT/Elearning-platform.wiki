@@ -18,7 +18,7 @@
 * Hva er Elæring? - Veronika
 * VARK - Henrik
 * Storyboards - Vegar
-* Servertesting - Frank og Henrik
-* About us side - 
+* Servertesting - Frank 
+* About us side - Frank
 
 
