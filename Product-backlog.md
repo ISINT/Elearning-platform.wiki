@@ -9,7 +9,7 @@
 * Recommended topics side -
 * Relevant links side -
 * Diplom - Vegar
-* Logg inn
+* Logg inn - Frank
 * Profil informasjon PHP - innlogging sjekk
 
 
