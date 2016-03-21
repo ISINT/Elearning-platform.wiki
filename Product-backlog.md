@@ -7,7 +7,7 @@
 * Nyhetsblog - Aside på oppgavesiden - Vegar
 * kontakt oss skjema - Veronika
 * Recommended topics side -
-* Relevant links side -
+* Relevant links side - Imen
 * Diplom - Vegar
 * Logg inn - Frank
 * Profil informasjon PHP - innlogging sjekk
