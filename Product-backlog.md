@@ -7,13 +7,14 @@
 * Nyhetsblog - Aside på oppgavesiden - Vegar
 * kontakt oss skjema - Veronika
 * Recommended topics side -
-* Relevant links side - Imen
 * Diplom - Vegar
 * Logg inn - Frank
 * Profil informasjon PHP - innlogging sjekk
+* Accomplishments side - Imen
 
 
 **Fullført**
+* Relevant links side - Imen
 * Beskrivelse av prosjektet med læringsmål - Imen
 * Hva er Elæring? - Veronika
 * VARK - Henrik
