@@ -3,12 +3,9 @@
 **I Venting**
 * Lage oppgaver/ Oppgaveside (Youtube video med kontrolspørsmål- pop up)- Henrik
 * Facebook deling av diplom 
-* jQuery (Drag and drop)
 * kontakt oss skjema - Veronika
-* Recommended topics side -
-* Logg inn - Frank
-* Profil informasjon PHP - innlogging sjekk
 * Accomplishments side - Imen
+* Recommended topics side -
 
 
 **Fullført**
@@ -21,5 +18,6 @@
 * Storyboards - Vegar
 * Servertesting - Frank 
 * About us side - Frank
-
-
+* Logg inn - Frank
+* Profil informasjon PHP - innlogging sjekk
+* jQuery (Drag and drop)
